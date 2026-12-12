@@ -1,0 +1,64 @@
+{
+  "name": "Boreal Spires",
+  "derivative": "minecraft:grove",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:snow_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice"
+        }
+      ]
+    },
+    {
+      "minHeight": 60,
+      "maxHeight": 60,
+      "palette": [
+        {
+          "block": "minecraft:stone"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.22,
+      "palette": [
+        {
+          "block": "minecraft:snow"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "flora/fir_1",
+        "flora/fir_2",
+        "flora/fir_3",
+        "flora/ice_1",
+        "flora/ice_2",
+        "flora/ice_3"
+      ],
+      "chance": 0.8,
+      "density": 2
+    }
+  ]
+}

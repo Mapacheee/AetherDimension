@@ -1,0 +1,67 @@
+{
+  "name": "Amber Mesas",
+  "derivative": "minecraft:savanna_plateau",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 60,
+      "maxHeight": 60,
+      "palette": [
+        {
+          "block": "minecraft:sandstone"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.22,
+      "palette": [
+        {
+          "block": "minecraft:short_grass"
+        },
+        {
+          "block": "minecraft:dandelion"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "flora/golden_1",
+        "flora/golden_2",
+        "flora/golden_3",
+        "flora/dawn_1",
+        "flora/dawn_2",
+        "flora/dawn_3"
+      ],
+      "chance": 0.64,
+      "density": 2
+    }
+  ]
+}

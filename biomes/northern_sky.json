@@ -1,0 +1,242 @@
+{
+  "name": "Northern Sky",
+  "derivative": "minecraft:the_void",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 4,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    }
+  ],
+  "mergeFloatingChildBiomes": true,
+  "floatingChildBiomes": [
+    {
+      "biome": "prism",
+      "footprintStyle": {
+        "style": "PERLIN",
+        "zoom": 0.91
+      },
+      "footprintThreshold": 0.53,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.45
+      },
+      "minHeightAboveSurface": 52,
+      "maxHeightAboveSurface": 96,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "FRACTAL_RM_SIMPLEX",
+        "zoom": 0.68
+      },
+      "maxTopHeight": 21,
+      "maxThickness": 55,
+      "bottomStyle": {
+        "style": "CELLULAR",
+        "zoom": 0.48
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 29,
+      "edgeTaperWidth": 8,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 3,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 2,
+          "maxHeight": 2,
+          "palette": [
+            {
+              "block": "minecraft:smooth_basalt"
+            },
+            {
+              "block": "minecraft:smooth_basalt"
+            },
+            {
+              "block": "minecraft:amethyst_block"
+            }
+          ]
+        },
+        {
+          "minHeight": 56,
+          "maxHeight": 56,
+          "palette": [
+            {
+              "block": "minecraft:smooth_basalt"
+            }
+          ]
+        }
+      ],
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 2.5,
+      "carveStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.48
+      },
+      "carveThreshold": 0.75,
+      "bottomObjectMode": "REPLACE",
+      "bottomObjectOverrides": [
+        {
+          "place": [
+            "flora/geode_1",
+            "flora/geode_2",
+            "flora/geode_3"
+          ],
+          "chance": 0.32,
+          "density": 1
+        }
+      ]
+    },
+    {
+      "biome": "meadow",
+      "footprintStyle": {
+        "style": "SIMPLEX",
+        "zoom": 1.55
+      },
+      "footprintThreshold": 0.47,
+      "altitudeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.95
+      },
+      "minHeightAboveSurface": 114,
+      "maxHeightAboveSurface": 164,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "PERLIN",
+        "zoom": 1.1
+      },
+      "maxTopHeight": 27,
+      "maxThickness": 74,
+      "bottomStyle": {
+        "style": "VASCULAR",
+        "zoom": 0.48
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 42,
+      "edgeTaperWidth": 13,
+      "edgeTaperExponent": 0.87,
+      "edgeTaperVariationAmplitude": 3,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 2,
+          "maxHeight": 2,
+          "palette": [
+            {
+              "block": "minecraft:calcite"
+            },
+            {
+              "block": "minecraft:calcite"
+            },
+            {
+              "block": "minecraft:tuff"
+            }
+          ]
+        },
+        {
+          "minHeight": 56,
+          "maxHeight": 56,
+          "palette": [
+            {
+              "block": "minecraft:calcite"
+            }
+          ]
+        }
+      ],
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 3.5,
+      "maxAbsoluteY": 191
+    },
+    {
+      "biome": "winter",
+      "footprintStyle": {
+        "style": "FRACTAL_FBM_SIMPLEX",
+        "zoom": 1.09
+      },
+      "footprintThreshold": 0.59,
+      "altitudeStyle": {
+        "style": "SIMPLEX",
+        "zoom": 2.45
+      },
+      "minHeightAboveSurface": 233,
+      "maxHeightAboveSurface": 261,
+      "topShapeMode": "NOISE",
+      "topShapeStyle": {
+        "style": "FRACTAL_RM_SIMPLEX",
+        "zoom": 0.68
+      },
+      "maxTopHeight": 34,
+      "maxThickness": 66,
+      "bottomStyle": {
+        "style": "FRACTAL_RM_SIMPLEX",
+        "zoom": 0.48
+      },
+      "bottomDepthMin": 4,
+      "bottomDepthMax": 27,
+      "edgeTaperWidth": 7,
+      "edgeTaperExponent": 1.18,
+      "edgeTaperVariationAmplitude": 3,
+      "bottomPaletteMode": "CUSTOM",
+      "bottomPalette": [
+        {
+          "minHeight": 2,
+          "maxHeight": 2,
+          "palette": [
+            {
+              "block": "minecraft:stone"
+            },
+            {
+              "block": "minecraft:stone"
+            },
+            {
+              "block": "minecraft:blue_ice"
+            }
+          ]
+        },
+        {
+          "minHeight": 56,
+          "maxHeight": 56,
+          "palette": [
+            {
+              "block": "minecraft:stone"
+            }
+          ]
+        }
+      ],
+      "wallWarpStyle": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "wallWarpAmplitude": 2.5,
+      "minAbsoluteY": 213,
+      "bottomObjectMode": "REPLACE",
+      "bottomObjectOverrides": [
+        {
+          "place": [
+            "flora/ice_1",
+            "flora/ice_2",
+            "flora/ice_3"
+          ],
+          "chance": 0.32,
+          "density": 1
+        }
+      ]
+    }
+  ]
+}

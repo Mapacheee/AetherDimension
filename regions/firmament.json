@@ -1,0 +1,21 @@
+{
+  "name": "The Firmament",
+  "landBiomes": [
+    "western_sky",
+    "auroral_sky",
+    "eastern_sky",
+    "northern_sky"
+  ],
+  "seaBiomes": [
+    "western_sky",
+    "auroral_sky",
+    "eastern_sky",
+    "northern_sky"
+  ],
+  "shoreBiomes": [
+    "western_sky",
+    "auroral_sky",
+    "eastern_sky",
+    "northern_sky"
+  ]
+}

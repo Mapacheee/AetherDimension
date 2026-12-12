@@ -1,0 +1,70 @@
+{
+  "name": "Aurora Gardens",
+  "derivative": "minecraft:cherry_grove",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:moss_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:rooted_dirt"
+        }
+      ]
+    },
+    {
+      "minHeight": 60,
+      "maxHeight": 60,
+      "palette": [
+        {
+          "block": "minecraft:mossy_cobblestone"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.22,
+      "palette": [
+        {
+          "block": "minecraft:pink_petals"
+        },
+        {
+          "block": "minecraft:azalea"
+        },
+        {
+          "block": "minecraft:lily_of_the_valley"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "flora/aurora_1",
+        "flora/aurora_2",
+        "flora/aurora_3",
+        "flora/willow_1",
+        "flora/willow_2",
+        "flora/willow_3"
+      ],
+      "chance": 0.94,
+      "density": 3
+    }
+  ]
+}

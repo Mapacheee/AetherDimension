@@ -1,0 +1,166 @@
+{
+  "name": "Aether Archipelago",
+  "version": 4,
+  "mode": {
+    "type": "OVERWORLD"
+  },
+  "regions": [
+    "firmament"
+  ],
+  "environment": "NORMAL",
+  "dimensionHeight": {
+    "min": -64,
+    "max": 320
+  },
+  "logicalHeight": 384,
+  "fluidHeight": -64,
+  "bedrock": false,
+  "carvingEnabled": false,
+  "landChance": 1,
+  "coordFractureDistance": 0,
+  "preventLeafDecay": true,
+  "rockPalette": {
+    "palette": [
+      {
+        "block": "minecraft:air",
+        "weight": 1
+      }
+    ]
+  },
+  "fluidPalette": {
+    "palette": [
+      {
+        "block": "minecraft:air",
+        "weight": 1
+      }
+    ]
+  },
+  "importedStructures": {
+    "disabled": [
+      "minecraft:"
+    ]
+  },
+  "importedFeatures": {
+    "enabled": false
+  },
+  "staticObjects": [
+    {
+      "object": "landmarks/dawn",
+      "position": {
+        "x": 8,
+        "y": 201,
+        "z": 8
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/aurora",
+      "position": {
+        "x": 40,
+        "y": 201,
+        "z": 8
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/zenith",
+      "position": {
+        "x": 8,
+        "y": 201,
+        "z": 40
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/dock",
+      "position": {
+        "x": 0,
+        "y": 201,
+        "z": 0
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/walkways",
+      "position": {
+        "x": 8,
+        "y": 201,
+        "z": 8
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/cloud_arch",
+      "position": {
+        "x": 688,
+        "y": 218,
+        "z": 64
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/skyroot_grove",
+      "position": {
+        "x": 336,
+        "y": 215,
+        "z": 688
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/sky_prism",
+      "position": {
+        "x": 688,
+        "y": 216,
+        "z": 688
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/lower_dock",
+      "position": {
+        "x": 0,
+        "y": 95,
+        "z": 0
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/zephyr_windmill",
+      "position": {
+        "x": -101,
+        "y": 214,
+        "z": -62
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/candle_path",
+      "position": {
+        "x": 0,
+        "y": 201,
+        "z": 0
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/twin_falls",
+      "position": {
+        "x": 126,
+        "y": 212,
+        "z": -82
+      },
+      "scale": 1
+    },
+    {
+      "object": "landmarks/wind_gate",
+      "position": {
+        "x": 202,
+        "y": 149,
+        "z": 87
+      },
+      "scale": 1
+    }
+  ],
+  "biomeZoom": 0.72
+}

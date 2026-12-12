@@ -1,0 +1,64 @@
+{
+  "name": "Iolite Ridges",
+  "derivative": "minecraft:stony_peaks",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:calcite"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:diorite"
+        }
+      ]
+    },
+    {
+      "minHeight": 60,
+      "maxHeight": 60,
+      "palette": [
+        {
+          "block": "minecraft:smooth_basalt"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.22,
+      "palette": [
+        {
+          "block": "minecraft:small_amethyst_bud"
+        },
+        {
+          "block": "minecraft:medium_amethyst_bud"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "flora/geode_1",
+        "flora/geode_2",
+        "flora/geode_3"
+      ],
+      "chance": 0.75,
+      "density": 2
+    }
+  ]
+}

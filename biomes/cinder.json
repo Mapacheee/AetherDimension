@@ -1,0 +1,104 @@
+{
+  "name": "Cinderwake Crags",
+  "derivative": "minecraft:eroded_badlands",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:basalt",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 5,
+      "palette": [
+        {
+          "block": "minecraft:red_terracotta",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "minHeight": 80,
+      "maxHeight": 80,
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.038,
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:red_mushroom"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "firmament/ember_1",
+        "firmament/ember_2",
+        "firmament/ember_3"
+      ],
+      "chance": 0.71,
+      "density": 2
+    },
+    {
+      "place": [
+        "firmament/slag_1",
+        "firmament/slag_2",
+        "firmament/slag_3"
+      ],
+      "chance": 0.44,
+      "density": 1
+    }
+  ]
+}

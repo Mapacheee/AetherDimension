@@ -1,0 +1,52 @@
+{
+  "name": "Aercloud Shoals",
+  "derivative": "minecraft:windswept_hills",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:white_wool",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:white_concrete"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:snow_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:light_blue_stained_glass"
+        }
+      ]
+    },
+    {
+      "minHeight": 18,
+      "maxHeight": 18,
+      "palette": [
+        {
+          "block": "minecraft:white_stained_glass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:white_wool"
+        }
+      ]
+    }
+  ]
+}

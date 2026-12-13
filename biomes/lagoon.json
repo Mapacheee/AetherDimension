@@ -14,41 +14,79 @@
       "maxHeight": 1,
       "palette": [
         {
-          "block": "minecraft:moss_block"
+          "block": "minecraft:moss_block",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:grass_block"
         }
       ]
     },
     {
       "minHeight": 3,
-      "maxHeight": 3,
+      "maxHeight": 4,
       "palette": [
         {
-          "block": "minecraft:clay"
+          "block": "minecraft:clay",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:tuff"
         }
       ]
     },
     {
-      "minHeight": 60,
-      "maxHeight": 60,
+      "minHeight": 3,
+      "maxHeight": 5,
       "palette": [
         {
-          "block": "minecraft:tuff"
+          "block": "minecraft:prismarine",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:dark_prismarine"
+        }
+      ]
+    },
+    {
+      "minHeight": 80,
+      "maxHeight": 80,
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:prismarine"
         }
       ]
     }
   ],
   "decorators": [
     {
-      "chance": 0.22,
+      "chance": 0.25,
       "palette": [
         {
-          "block": "minecraft:fern"
+          "block": "minecraft:fern",
+          "weight": 6
         },
         {
           "block": "minecraft:azalea"
         },
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:flowering_azalea"
+        },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:blue_orchid",
+          "weight": 2
         }
       ]
     }
@@ -58,13 +96,37 @@
       "place": [
         "flora/willow_1",
         "flora/willow_2",
-        "flora/willow_3",
+        "flora/willow_3"
+      ],
+      "chance": 0.73,
+      "density": 2
+    },
+    {
+      "place": [
+        "firmament/tide_1",
+        "firmament/tide_2",
+        "firmament/tide_3"
+      ],
+      "chance": 0.44,
+      "density": 1
+    },
+    {
+      "place": [
         "flora/geode_1",
         "flora/geode_2",
         "flora/geode_3"
       ],
-      "chance": 0.64,
-      "density": 2
+      "chance": 0.23,
+      "density": 1
+    },
+    {
+      "place": [
+        "firmament/spring_1",
+        "firmament/spring_2",
+        "firmament/spring_3"
+      ],
+      "chance": 0.24,
+      "density": 1
     }
   ]
 }

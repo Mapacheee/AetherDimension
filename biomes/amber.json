@@ -14,38 +14,72 @@
       "maxHeight": 1,
       "palette": [
         {
-          "block": "minecraft:grass_block"
+          "block": "minecraft:grass_block",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:coarse_dirt"
         }
       ]
     },
     {
       "minHeight": 3,
-      "maxHeight": 3,
+      "maxHeight": 4,
       "palette": [
         {
-          "block": "minecraft:terracotta"
+          "block": "minecraft:terracotta",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:orange_terracotta"
         }
       ]
     },
     {
-      "minHeight": 60,
-      "maxHeight": 60,
+      "minHeight": 3,
+      "maxHeight": 5,
       "palette": [
         {
+          "block": "minecraft:yellow_terracotta",
+          "weight": 6
+        },
+        {
           "block": "minecraft:sandstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 80,
+      "maxHeight": 80,
+      "palette": [
+        {
+          "block": "minecraft:red_sandstone",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:terracotta"
         }
       ]
     }
   ],
   "decorators": [
     {
-      "chance": 0.22,
+      "chance": 0.2,
       "palette": [
         {
-          "block": "minecraft:short_grass"
+          "block": "minecraft:short_grass",
+          "weight": 6
         },
         {
-          "block": "minecraft:dandelion"
+          "block": "minecraft:dandelion",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:orange_tulip",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:red_tulip"
         }
       ]
     }
@@ -53,15 +87,30 @@
   "objects": [
     {
       "place": [
+        "firmament/sungold_1",
+        "firmament/sungold_2",
+        "firmament/sungold_3"
+      ],
+      "chance": 0.61,
+      "density": 2
+    },
+    {
+      "place": [
         "flora/golden_1",
         "flora/golden_2",
-        "flora/golden_3",
-        "flora/dawn_1",
-        "flora/dawn_2",
-        "flora/dawn_3"
+        "flora/golden_3"
       ],
-      "chance": 0.64,
-      "density": 2
+      "chance": 0.48,
+      "density": 1
+    },
+    {
+      "place": [
+        "firmament/wayside_1",
+        "firmament/wayside_2",
+        "firmament/wayside_3"
+      ],
+      "chance": 0.09,
+      "density": 1
     }
   ]
 }

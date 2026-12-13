@@ -1,0 +1,120 @@
+{
+  "name": "Skyroot Wilds",
+  "derivative": "minecraft:forest",
+  "generators": [
+    {
+      "generator": "void",
+      "min": 0,
+      "max": 0
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:grass_block",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:rooted_dirt",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:dirt"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 5,
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:calcite",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "minHeight": 80,
+      "maxHeight": 80,
+      "palette": [
+        {
+          "block": "minecraft:calcite",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.255,
+      "palette": [
+        {
+          "block": "minecraft:short_grass",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:fern",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:azure_bluet"
+        },
+        {
+          "block": "minecraft:azalea"
+        },
+        {
+          "block": "minecraft:blue_orchid"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "firmament/skyroot_1",
+        "firmament/skyroot_2",
+        "firmament/skyroot_3"
+      ],
+      "chance": 0.77,
+      "density": 3
+    },
+    {
+      "place": [
+        "flora/willow_1",
+        "flora/willow_2",
+        "flora/willow_3"
+      ],
+      "chance": 0.32,
+      "density": 1
+    },
+    {
+      "place": [
+        "firmament/tide_1",
+        "firmament/tide_2",
+        "firmament/tide_3"
+      ],
+      "chance": 0.12,
+      "density": 1
+    }
+  ]
+}

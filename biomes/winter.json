@@ -14,35 +14,65 @@
       "maxHeight": 1,
       "palette": [
         {
-          "block": "minecraft:snow_block"
-        }
-      ]
-    },
-    {
-      "minHeight": 3,
-      "maxHeight": 3,
-      "palette": [
+          "block": "minecraft:snow_block",
+          "weight": 8
+        },
         {
           "block": "minecraft:packed_ice"
         }
       ]
     },
     {
-      "minHeight": 60,
-      "maxHeight": 60,
+      "minHeight": 3,
+      "maxHeight": 4,
       "palette": [
         {
-          "block": "minecraft:stone"
+          "block": "minecraft:snow_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:packed_ice",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 5,
+      "palette": [
+        {
+          "block": "minecraft:packed_ice",
+          "weight": 9
+        },
+        {
+          "block": "minecraft:blue_ice"
+        }
+      ]
+    },
+    {
+      "minHeight": 80,
+      "maxHeight": 80,
+      "palette": [
+        {
+          "block": "minecraft:stone",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:packed_ice"
         }
       ]
     }
   ],
   "decorators": [
     {
-      "chance": 0.22,
+      "chance": 0.18,
       "palette": [
         {
-          "block": "minecraft:snow"
+          "block": "minecraft:snow",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:ice_crystal"
         }
       ]
     }
@@ -52,13 +82,28 @@
       "place": [
         "flora/fir_1",
         "flora/fir_2",
-        "flora/fir_3",
-        "flora/ice_1",
-        "flora/ice_2",
-        "flora/ice_3"
+        "flora/fir_3"
       ],
-      "chance": 0.8,
+      "chance": 0.64,
       "density": 2
+    },
+    {
+      "place": [
+        "firmament/rime_1",
+        "firmament/rime_2",
+        "firmament/rime_3"
+      ],
+      "chance": 0.57,
+      "density": 1
+    },
+    {
+      "place": [
+        "firmament/wayside_1",
+        "firmament/wayside_2",
+        "firmament/wayside_3"
+      ],
+      "chance": 0.066,
+      "density": 1
     }
   ]
 }

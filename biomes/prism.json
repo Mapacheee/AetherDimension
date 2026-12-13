@@ -14,38 +14,68 @@
       "maxHeight": 1,
       "palette": [
         {
+          "block": "minecraft:calcite",
+          "weight": 9
+        },
+        {
+          "block": "minecraft:amethyst_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:diorite",
+          "weight": 8
+        },
+        {
           "block": "minecraft:calcite"
         }
       ]
     },
     {
       "minHeight": 3,
-      "maxHeight": 3,
+      "maxHeight": 5,
       "palette": [
         {
-          "block": "minecraft:diorite"
+          "block": "minecraft:smooth_basalt",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:amethyst_block"
         }
       ]
     },
     {
-      "minHeight": 60,
-      "maxHeight": 60,
+      "minHeight": 80,
+      "maxHeight": 80,
       "palette": [
         {
-          "block": "minecraft:smooth_basalt"
+          "block": "minecraft:smooth_basalt",
+          "weight": 9
+        },
+        {
+          "block": "minecraft:tuff"
         }
       ]
     }
   ],
   "decorators": [
     {
-      "chance": 0.22,
+      "chance": 0.092,
       "palette": [
         {
-          "block": "minecraft:small_amethyst_bud"
+          "block": "minecraft:small_amethyst_bud",
+          "weight": 5
         },
         {
-          "block": "minecraft:medium_amethyst_bud"
+          "block": "minecraft:medium_amethyst_bud",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:large_amethyst_bud"
         }
       ]
     }
@@ -53,12 +83,21 @@
   "objects": [
     {
       "place": [
+        "firmament/iolite_1",
+        "firmament/iolite_2",
+        "firmament/iolite_3"
+      ],
+      "chance": 0.64,
+      "density": 2
+    },
+    {
+      "place": [
         "flora/geode_1",
         "flora/geode_2",
         "flora/geode_3"
       ],
-      "chance": 0.75,
-      "density": 2
+      "chance": 0.65,
+      "density": 1
     }
   ]
 }

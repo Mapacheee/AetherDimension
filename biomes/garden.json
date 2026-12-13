@@ -14,41 +14,76 @@
       "maxHeight": 1,
       "palette": [
         {
-          "block": "minecraft:moss_block"
+          "block": "minecraft:moss_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 6
         }
       ]
     },
     {
       "minHeight": 3,
-      "maxHeight": 3,
+      "maxHeight": 4,
       "palette": [
         {
-          "block": "minecraft:rooted_dirt"
+          "block": "minecraft:rooted_dirt",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:dirt"
         }
       ]
     },
     {
-      "minHeight": 60,
-      "maxHeight": 60,
+      "minHeight": 3,
+      "maxHeight": 5,
       "palette": [
         {
-          "block": "minecraft:mossy_cobblestone"
+          "block": "minecraft:mossy_cobblestone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    },
+    {
+      "minHeight": 80,
+      "maxHeight": 80,
+      "palette": [
+        {
+          "block": "minecraft:calcite",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:diorite"
         }
       ]
     }
   ],
   "decorators": [
     {
-      "chance": 0.22,
+      "chance": 0.27,
       "palette": [
         {
-          "block": "minecraft:pink_petals"
+          "block": "minecraft:short_grass",
+          "weight": 5
         },
         {
-          "block": "minecraft:azalea"
+          "block": "minecraft:pink_petals",
+          "weight": 4
         },
         {
-          "block": "minecraft:lily_of_the_valley"
+          "block": "minecraft:lily_of_the_valley",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:pink_tulip"
+        },
+        {
+          "block": "minecraft:flowering_azalea"
         }
       ]
     }
@@ -56,15 +91,30 @@
   "objects": [
     {
       "place": [
+        "firmament/blossom_1",
+        "firmament/blossom_2",
+        "firmament/blossom_3"
+      ],
+      "chance": 0.55,
+      "density": 2
+    },
+    {
+      "place": [
         "flora/aurora_1",
         "flora/aurora_2",
-        "flora/aurora_3",
-        "flora/willow_1",
-        "flora/willow_2",
-        "flora/willow_3"
+        "flora/aurora_3"
       ],
-      "chance": 0.94,
-      "density": 3
+      "chance": 0.76,
+      "density": 1
+    },
+    {
+      "place": [
+        "firmament/wayside_1",
+        "firmament/wayside_2",
+        "firmament/wayside_3"
+      ],
+      "chance": 0.115,
+      "density": 1
     }
   ]
 }

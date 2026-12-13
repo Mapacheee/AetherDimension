@@ -4,9 +4,9 @@
 
 Start at Dawn Shrine and follow the southern walkway to the cloud bridge. Twelve spans carry you over the lower islands to the pools of Silver Court. Below the bridge, trees cling to narrow ledges. High above it, ice spires and amethyst ridges break through the clouds.
 
-![View from a flowering canopy across the windmill bridge, with ice spires above and rolling islands below](previews/archipelago.png)
+[![Silver Court with its white colonnade, golden trees and cloud bridge beneath the ice islands](previews/landmarks/silver-court.jpg)](previews/landmarks/silver-court.jpg)
 
-*The windmill bridge in the original archipelago. The [photo route](PHOTO-ROUTE.md) covers all nine island biomes in the current generation.*
+*Silver Court on seed `66202314` · [Original windmill view](previews/archipelago.png)*
 
 ## Installation
 
@@ -31,17 +31,13 @@ Iris can pin a copy of the pack to an existing world. Use a new dimension for th
 
 ## Island biomes
 
-| Biome | What to look for |
-| --- | --- |
-| [Zephyr Meadows](biomes/meadow.json) | Cornflowers, pale cliffs and small wayside ruins beneath flowering trees. |
-| [Mist Reefs](biomes/lagoon.json) | Ferns and willows surround spring pools set into prismarine ledges. |
-| [Amber Mesas](biomes/amber.json) | Sunlit golden crowns above bands of terracotta and sandstone. |
-| [Aurora Gardens](biomes/garden.json) | Cherry blossoms and pink petals above hanging roots. |
-| [Iolite Ridges](biomes/prism.json) | Purple crystal clusters on calcite slopes and basalt cliffs. |
-| [Boreal Spires](biomes/winter.json) | Snowy firs and frost formations above pendants of blue ice. |
-| [Skyroot Wilds](biomes/skyroot.json) | Broad teal canopies and roots reaching through the island floor. |
-| [Cinderwake Crags](biomes/cinder.json) | Bright ember formations among carved blackstone shelves and basalt spurs. |
-| [Aercloud Shoals](biomes/aercloud.json) | Walkable low cloud banks with translucent white and pink undersides. Mind the gaps. |
+Select a screenshot to see it at full resolution or a biome name to open its Iris configuration.
+
+| | | |
+| :---: | :---: | :---: |
+| [![Willow branches above a grassy ravine](previews/biomes/meadow.jpg)](previews/biomes/meadow.jpg)<br>**[Zephyr Meadows](biomes/meadow.json)**<br>Cornflowers, pale cliffs and small wayside ruins beneath flowering trees. | [![Mossy ledges beside dark rock and an amethyst cluster](previews/biomes/lagoon.jpg)](previews/biomes/lagoon.jpg)<br>**[Mist Reefs](biomes/lagoon.json)**<br>Ferns and willows surround spring pools set into prismarine ledges. | [![Golden tree above terraced grass and exposed stone](previews/biomes/amber.jpg)](previews/biomes/amber.jpg)<br>**[Amber Mesas](biomes/amber.json)**<br>Sunlit golden crowns above bands of terracotta and sandstone. |
+| [![Pink cherry trees on a grassy floating shelf](previews/biomes/garden.jpg)](previews/biomes/garden.jpg)<br>**[Aurora Gardens](biomes/garden.json)**<br>Cherry blossoms and pink petals above hanging roots. | [![Violet crystals among pale ridges](previews/biomes/prism.jpg)](previews/biomes/prism.jpg)<br>**[Iolite Ridges](biomes/prism.json)**<br>Purple crystal clusters on calcite slopes and basalt cliffs. | [![Blue ice peaks and snowfields above the clouds](previews/biomes/winter.jpg)](previews/biomes/winter.jpg)<br>**[Boreal Spires](biomes/winter.json)**<br>Snowy firs and frost formations above pendants of blue ice. |
+| [![Teal tree crowns on a rocky island](previews/biomes/skyroot.jpg)](previews/biomes/skyroot.jpg)<br>**[Skyroot Wilds](biomes/skyroot.json)**<br>Broad teal canopies and roots reaching through the island floor. | [![Glowing seams along the edge of a dark floating island](previews/biomes/cinder.jpg)](previews/biomes/cinder.jpg)<br>**[Cinderwake Crags](biomes/cinder.json)**<br>Bright ember formations among carved blackstone shelves and basalt spurs. | [![Low banks of clouds beneath towering island cliffs](previews/biomes/aercloud.jpg)](previews/biomes/aercloud.jpg)<br>**[Aercloud Shoals](biomes/aercloud.json)**<br>Walkable low cloud banks with translucent white and pink undersides. Mind the gaps. |
 
 ## Sky layers
 
@@ -57,6 +53,11 @@ Iris can pin a copy of the pack to an existing world. Use a new dimension for th
 The numbers are placement ranges in blocks above the generator's base surface. Peaks rise above these ranges and rock, roots and ice extend below them. A profile can leave open sky at any given location.
 
 ## Landmarks
+
+| | |
+| :---: | :---: |
+| [![White temple at the end of the cloud bridge](previews/landmarks/silver-court.jpg)](previews/landmarks/silver-court.jpg)<br>**Silver Court** | [![Copper entrance set into a green island](previews/landmarks/bronze-hollow.jpg)](previews/landmarks/bronze-hollow.jpg)<br>**Bronze Hollow** |
+| [![Golden canopy above a glowing round island](previews/landmarks/helios.jpg)](previews/landmarks/helios.jpg)<br>**Helios** | [![Ice arches on a snowy platform above cherry trees](previews/landmarks/frostglass-observatory.jpg)](previews/landmarks/frostglass-observatory.jpg)<br>**Frostglass Observatory** |
 
 From the upper dock, head northwest along the spruce bridge. On the far bank, follow the dirt path around the wheat field to the north entrance of **Zephyr Windmill**. The ladder inside connects the workshop, the map room and the lookout.
 
